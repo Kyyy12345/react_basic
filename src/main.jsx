@@ -9,6 +9,14 @@ import App02_03 from './ch02/App02_03';
 import App02_04 from './ch02/App02_04';
 import App02_05 from './ch02/App02_05';
 import 구조분해 from './ch02/구조분해';
+import Inputs from './ch02/Inputs';
+import SearchName from './ch02/SearchName';
+import UseEffect01 from './ch03/UseEffect01';
+import UseEffect03 from './ch03/UseEffect03';
+import App02_03_practice from './ch02/App02_03_pratice';
+import App02_04_practice from './ch02/App02_04_practice';
+import InputSample from './ch03/InputSample';
+import UseEffect04 from './ch03/UseEffect04';
 
 // 컴포넌트 만드세요 -> src 폴더 안에 대문자로 시작하는 기능을 만들겠다는 의미
 // 무조건 함수 만들거고 만들어진 함수로 함수를 export할거임
@@ -52,9 +60,17 @@ const appObj = {
     ch02_3: <App02_03/>,
     ch02_4: <App02_04/>,
     ch02_5: <App02_05/>,
-    구조분해: <구조분해/>,
+    // 구조분해: <구조분해/>,
+    inputs: <Inputs />,
+    searchName: <SearchName/>,
+    useEffect: <UseEffect01/>,
+    useEffect3: <UseEffect03/>,
+    prac02_03: <App02_03_practice/>,
+    prac02_04: <App02_04_practice/>,
+    inputsample: <InputSample/>,
+    useEffect4: <UseEffect04/>,
 }
 
-createRoot(document.getElementById("root")).render(appObj.구조분해); //화면에 그려 한번만 호출 / counter가 다시 호출된다
+createRoot(document.getElementById("root")).render(appObj.useEffect4); //화면에 그려 한번만 호출 / counter가 다시 호출된다
 
 

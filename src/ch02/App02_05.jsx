@@ -25,8 +25,8 @@ function InputBox({id, password, setId, setPassword}) {
     }
 
     return <div className="input-box">
-        <input type="text" onChange={handleIdOnChange}/>
-        <input type="text" onChange={handlePasswordOnChange}/>
+        <input type="text" value={id} onChange={handleIdOnChange}/>
+        <input type="text" value={password} onChange={handlePasswordOnChange}/>
     </div>
 
 }
