@@ -17,6 +17,7 @@ import App02_03_practice from './ch02/App02_03_pratice';
 import App02_04_practice from './ch02/App02_04_practice';
 import InputSample from './ch03/InputSample';
 import UseEffect04 from './ch03/UseEffect04';
+import Axios03 from './ch04/Axios03';
 
 // 컴포넌트 만드세요 -> src 폴더 안에 대문자로 시작하는 기능을 만들겠다는 의미
 // 무조건 함수 만들거고 만들어진 함수로 함수를 export할거임
@@ -69,8 +70,9 @@ const appObj = {
     prac02_04: <App02_04_practice/>,
     inputsample: <InputSample/>,
     useEffect4: <UseEffect04/>,
+    axios03: <Axios03/>,
 }
 
-createRoot(document.getElementById("root")).render(appObj.useEffect4); //화면에 그려 한번만 호출 / counter가 다시 호출된다
+createRoot(document.getElementById("root")).render(appObj.axios03); //화면에 그려 한번만 호출 / counter가 다시 호출된다
 
 
