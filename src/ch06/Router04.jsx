@@ -1,0 +1,46 @@
+import { Route, Routes } from "react-router";
+import { BrowserRouter, Link, useSearchParams } from "react-router";
+
+//params - SearchParams(get요청) - pathValueable?
+function Router04() {
+    return <BrowserRouter>
+
+        <div>
+            <Link to={"/p1?name=김준일&age=32"}>p1</Link>
+            <div></div>
+            <Link to={"/p2?name=김준이&age=33"}>p2</Link>
+        </div>
+        <Routes>
+            <Route path="/p1" element={<Page1/>}></Route>
+            <Route path="/p2" element={<Page2/>}></Route>
+        </Routes>
+    </BrowserRouter>
+}
+
+function Page1() {
+    const [searchParams, setSearchParams] = useSearchParams();
+
+    console.log(searchParams.get("name"));
+    console.log(searchParams.get("age"));
+    
+    
+    return <div>
+        <h3>이름: {searchParams.get("name")}</h3>
+        <h3>나이: {searchParams.get("age")}</h3>
+    </div>
+}
+
+function Page2() {
+    const [searchParams, setSearchParams] = useSearchParams();
+
+    console.log(searchParams.get("name"));
+    console.log(searchParams.get("age"));
+    
+    
+    return <div>
+        <h3>이름: {searchParams.get("name")}</h3>
+        <h3>나이: {searchParams.get("age")}</h3>
+    </div>
+}
+
+export default Router04;
